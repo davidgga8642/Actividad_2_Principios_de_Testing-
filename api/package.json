@@ -68,7 +68,7 @@
     "jest": "^30.2.0",
     "jsdoc": "^4.0.2",
     "mongodb-memory-server": "^10.3.0",
-    "nodemon": "^3.0.1",
+    "nodemon": "^3.1.11",
     "source-map-loader": "^0.2.4",
     "supertest": "^7.1.4",
     "swagger-jsdoc": "^6.2.8",
